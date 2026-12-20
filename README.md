@@ -1,26 +1,55 @@
-# 方塊指南 — Minecraft 資源導引站
 
-純 HTML / CSS / JavaScript 靜態網站，可直接部署到 GitHub Pages。
+# MineNexus
+
+Minecraft 網站導引站。
+
+## 網站功能
+
+- 一般卡片模式
+- 精簡列表模式
+- 網站搜尋
+- 分類篩選
+- Java / Bedrock 版本篩選
+- 網站收藏（LocalStorage）
+- 精選推薦
+- 網站 Favicon
+- 繁體中文 / 簡體中文
+- GitHub 投稿入口
+- 聯絡信箱
+
+## 檔案結構
+
+- index.html：網站主頁
+- style.css：網站樣式
+- script.js：網站功能
+- websites.json：網站資料
 
 ## 本機預覽
-直接以瀏覽器開啟 `index.html` 即可。
 
-## 部署到 GitHub Pages
-1. 建立一個 GitHub repository。
-2. 將 `index.html` 推送到 repository 根目錄。
-3. 開啟 **Settings → Pages**。
-4. 在 **Build and deployment** 選擇 **Deploy from a branch**。
-5. Branch 選 `main`、資料夾選 `/ (root)`，按 Save。
-6. 等待 GitHub Pages 部署完成，即可透過提供的網址瀏覽。
+建議使用 VS Code 的 Live Server 開啟網站。
 
-## 新增資源
-在 `index.html` 的 `resources` 陣列新增一筆資料，欄位順序如下：
+不要直接雙擊 index.html，因為網站使用 fetch() 讀取 websites.json。
 
-`[名稱, 網址, 分類ID, 繁體中文說明, 簡體中文說明, 卡片縮寫]`
+## GitHub Pages 部署
 
-可用分類 ID：`redstone`, `commands`, `packs`, `mods`, `download`, `world`, `build`, `skin`, `server`, `wiki`。
+1. 將所有檔案上傳到 GitHub Repository。
+2. 開啟 Repository 的 Settings。
+3. 進入 Pages。
+4. 選擇 Deploy from a branch。
+5. Branch 選擇 main，資料夾選擇 / (root)。
+6. 儲存並等待部署。
 
-## 注意
-- 本站為非官方導引站，與 Mojang Studios / Microsoft 無隸屬關係。
-- 外部網站的網址、服務內容及版本支援可能變動，正式公開前建議逐一檢查。
-- 部分社群工具可能停止維護或不再支援最新版本；使用前請確認相容性。
+## 投稿
+
+https://github.com/jay1334550/MineNexus/issues/new
+
+請確認 Repository 已啟用 Issues。
+
+## 聯絡方式
+
+jay13345@protonmail.com
+
+## 免責聲明
+
+MineNexus 是非官方 Minecraft 資源導引網站，
+與 Mojang Studios 或 Microsoft 無隸屬關係。
