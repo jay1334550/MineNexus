@@ -1,0 +1,228 @@
+
+[
+  {
+    "id": "minecraft",
+    "name": "Minecraft 官方網站",
+    "url": "https://www.minecraft.net/",
+    "category": "official",
+    "description": "Minecraft 官方網站，提供遊戲資訊、更新消息與官方資源。",
+    "edition": "both",
+    "featured": true
+  },
+  {
+    "id": "wiki",
+    "name": "Minecraft Wiki",
+    "url": "https://minecraft.wiki/",
+    "category": "wiki",
+    "description": "Minecraft 完整百科，查詢方塊、生物、合成與遊戲機制。",
+    "edition": "both",
+    "featured": true
+  },
+  {
+    "id": "curseforge",
+    "name": "CurseForge",
+    "url": "https://www.curseforge.com/minecraft",
+    "category": "mods",
+    "description": "下載 Minecraft 模組、模組包與其他玩家創作。",
+    "edition": "java",
+    "featured": true
+  },
+  {
+    "id": "modrinth",
+    "name": "Modrinth",
+    "url": "https://modrinth.com/",
+    "category": "mods",
+    "description": "開放式 Minecraft 模組、資源包與外掛分享平台。",
+    "edition": "both",
+    "featured": true
+  },
+  {
+    "id": "planetminecraft",
+    "name": "Planet Minecraft",
+    "url": "https://www.planetminecraft.com/",
+    "category": "community",
+    "description": "分享地圖、皮膚、材質包與 Minecraft 創作。",
+    "edition": "both",
+    "featured": true
+  },
+  {
+    "id": "namemc",
+    "name": "NameMC",
+    "url": "https://namemc.com/",
+    "category": "tools",
+    "description": "查詢 Minecraft 玩家名稱、皮膚與伺服器資訊。",
+    "edition": "java",
+    "featured": false
+  },
+  {
+    "id": "minecraftskins",
+    "name": "MinecraftSkins",
+    "url": "https://www.minecraftskins.com/",
+    "category": "skins",
+    "description": "瀏覽與下載 Minecraft 玩家皮膚。",
+    "edition": "both",
+    "featured": false
+  },
+  {
+    "id": "novaskin",
+    "name": "Nova Skin",
+    "url": "https://minecraft.novaskin.me/",
+    "category": "skins",
+    "description": "線上 Minecraft 皮膚編輯與預覽工具。",
+    "edition": "both",
+    "featured": false
+  },
+  {
+    "id": "chunkbase",
+    "name": "Chunk Base",
+    "url": "https://www.chunkbase.com/",
+    "category": "tools",
+    "description": "使用種子地圖尋找村莊、生態域與其他地形。",
+    "edition": "both",
+    "featured": true
+  },
+  {
+    "id": "misode",
+    "name": "Misode",
+    "url": "https://misode.github.io/",
+    "category": "tools",
+    "description": "Minecraft 資料包、戰利品表與指令生成工具。",
+    "edition": "java",
+    "featured": false
+  },
+  {
+    "id": "minecraftforum",
+    "name": "Minecraft Forum",
+    "url": "https://www.minecraftforum.net/",
+    "category": "community",
+    "description": "Minecraft 玩家討論、作品分享與社群交流。",
+    "edition": "both",
+    "featured": false
+  },
+  {
+    "id": "hangar",
+    "name": "Hangar",
+    "url": "https://hangar.papermc.io/",
+    "category": "plugins",
+    "description": "PaperMC 生態系的 Minecraft 伺服器外掛平台。",
+    "edition": "java",
+    "featured": false
+  },
+  {
+    "id": "spigot",
+    "name": "SpigotMC",
+    "url": "https://www.spigotmc.org/",
+    "category": "plugins",
+    "description": "Minecraft Java 伺服器外掛與社群平台。",
+    "edition": "java",
+    "featured": false
+  },
+  {
+    "id": "geyser",
+    "name": "GeyserMC",
+    "url": "https://geysermc.org/",
+    "category": "servers",
+    "description": "讓 Bedrock 玩家連線到 Java 版 Minecraft 伺服器。",
+    "edition": "both",
+    "featured": false
+  },
+  {
+    "id": "aternos",
+    "name": "Aternos",
+    "url": "https://aternos.org/",
+    "category": "servers",
+    "description": "免費 Minecraft 伺服器架設服務。",
+    "edition": "both",
+    "featured": true
+  },
+  {
+    "id": "falix",
+    "name": "Falix",
+    "url": "https://falixnodes.net/",
+    "category": "servers",
+    "description": "Minecraft 伺服器託管與管理服務。",
+    "edition": "both",
+    "featured": false
+  },
+  {
+    "id": "minecraftmaps",
+    "name": "Minecraft Maps",
+    "url": "https://www.minecraftmaps.com/",
+    "category": "maps",
+    "description": "下載冒險、解謎、生存與其他玩家地圖。",
+    "edition": "both",
+    "featured": false
+  },
+  {
+    "id": "mcpedl",
+    "name": "MCPEDL",
+    "url": "https://mcpedl.com/",
+    "category": "bedrock",
+    "description": "Bedrock 版附加包、地圖、材質與皮膚。",
+    "edition": "bedrock",
+    "featured": true
+  },
+  {
+    "id": "bedrock",
+    "name": "Minecraft Bedrock 官方資訊",
+    "url": "https://www.minecraft.net/en-us/about-minecraft",
+    "category": "bedrock",
+    "description": "了解 Minecraft 各平台版本與 Bedrock 相關資訊。",
+    "edition": "bedrock",
+    "featured": false
+  },
+  {
+    "id": "fabric",
+    "name": "Fabric",
+    "url": "https://fabricmc.net/",
+    "category": "mods",
+    "description": "輕量化 Minecraft Java 模組載入器。",
+    "edition": "java",
+    "featured": false
+  },
+  {
+    "id": "forge",
+    "name": "Minecraft Forge",
+    "url": "https://files.minecraftforge.net/",
+    "category": "mods",
+    "description": "Minecraft Java 模組載入器與模組開發平台。",
+    "edition": "java",
+    "featured": false
+  },
+  {
+    "id": "optifine",
+    "name": "OptiFine",
+    "url": "https://optifine.net/",
+    "category": "mods",
+    "description": "Minecraft Java 畫面最佳化與光影支援工具。",
+    "edition": "java",
+    "featured": false
+  },
+  {
+    "id": "iris",
+    "name": "Iris Shaders",
+    "url": "https://www.irisshaders.dev/",
+    "category": "mods",
+    "description": "Minecraft Java 光影模組。",
+    "edition": "java",
+    "featured": false
+  },
+  {
+    "id": "sodium",
+    "name": "Sodium",
+    "url": "https://modrinth.com/mod/sodium",
+    "category": "mods",
+    "description": "改善 Minecraft Java 遊戲效能的最佳化模組。",
+    "edition": "java",
+    "featured": false
+  },
+  {
+    "id": "bluemap",
+    "name": "BlueMap",
+    "url": "https://bluemap.bluecolored.de/",
+    "category": "tools",
+    "description": "將 Minecraft 世界轉換成可瀏覽的 3D 網頁地圖。",
+    "edition": "java",
+    "featured": false
+  }
+]
