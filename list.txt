@@ -25,10 +25,13 @@ https://www.realtimerendering.com/erich/minecraft/public/mineways/
 https://mcreator.net/
 https://www.fontspace.com/category/minecraft
 https://www.armortrims.com/
+https://bluemap.bluecolored.de/
+https://mcpedl.com/
 
 論壇
 https://www.minebbs.com/
 https://klpbbs.com/
+https://www.minecraftforum.net/
 
 wiki
 https://minecraft.wiki/
@@ -43,3 +46,4 @@ mod
 https://optifine.net/home
 https://www.irisshaders.dev/
 https://www.curseforge.com/minecraft/mc-mods/i18nupdatemod
+https://modrinth.com/mod/sodium
