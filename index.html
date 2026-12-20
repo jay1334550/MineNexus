@@ -1,147 +1,140 @@
-<!doctype html>
+
+<!DOCTYPE html>
 <html lang="zh-Hant">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#101810">
-<meta name="description" content="Minecraft 玩家必備網站與線上工具導引站，收錄生電、指令、材質包、模組、地圖、伺服器等資源。">
-<title>方塊指南 — Minecraft 資源導引站</title>
-<style>
-:root{color-scheme:dark;--bg:#0d120f;--panel:#141c16;--panel2:#19241b;--line:#29372c;--text:#edf4ed;--muted:#9aab9d;--green:#8be28b;--green2:#b8f5a8;--lime:#d2f58c;--shadow:0 18px 50px #0005}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 80% -10%,#28452b66,transparent 38%),var(--bg);color:var(--text);font:15px/1.65 Inter,"Noto Sans TC","Microsoft JhengHei",system-ui,sans-serif}
-a{color:inherit;text-decoration:none}button,input{font:inherit}.wrap{width:min(1220px,calc(100% - 40px));margin:auto}
-header{position:sticky;top:0;z-index:10;background:#0d120fe8;backdrop-filter:blur(16px);border-bottom:1px solid #ffffff12}
-.nav{height:72px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{display:flex;align-items:center;gap:11px;font-weight:850;letter-spacing:-.5px;font-size:19px}.logo{width:34px;height:34px;border-radius:10px;background:linear-gradient(145deg,#b8f5a8,#4a9d55);display:grid;place-items:center;color:#102014;font-size:20px;box-shadow:0 5px 18px #76d77c44}.navright{display:flex;align-items:center;gap:10px}.pillbtn{border:1px solid var(--line);background:var(--panel);color:var(--text);padding:8px 13px;border-radius:10px;cursor:pointer}.pillbtn:hover{border-color:#7fcf7f;color:var(--green2)}
-.hero{padding:65px 0 36px}.eyebrow{display:inline-flex;gap:8px;align-items:center;color:var(--green2);font-size:12px;font-weight:800;letter-spacing:1.4px;text-transform:uppercase}.eyebrow:before{content:"";width:20px;height:2px;background:var(--green)}h1{font-size:clamp(34px,5vw,58px);line-height:1.12;letter-spacing:-2px;margin:15px 0 16px;max-width:760px}.hero p{color:var(--muted);font-size:17px;max-width:680px;margin:0}.hero strong{color:var(--green2)}
-.stats{display:flex;gap:28px;margin-top:27px;flex-wrap:wrap}.stat b{display:block;font-size:21px;color:var(--green2)}.stat span{font-size:12px;color:var(--muted)}
-.searchbar{display:flex;align-items:center;gap:12px;margin:28px 0 24px;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:0 16px;box-shadow:var(--shadow)}.searchbar input{width:100%;background:transparent;border:0;outline:0;color:var(--text);padding:16px 0;font-size:15px}.searchbar input::placeholder{color:#718074}.searchicon{font-size:19px;color:var(--green)}
-.layout{display:grid;grid-template-columns:230px minmax(0,1fr);gap:28px;padding-bottom:80px}.sidebar{position:sticky;top:96px;align-self:start}.sidehead{font-size:11px;color:#77867a;letter-spacing:1.4px;font-weight:800;margin:5px 0 12px}.catlist{display:grid;gap:5px}.cat{border:0;text-align:left;background:transparent;color:var(--muted);padding:10px 12px;border-radius:9px;cursor:pointer;display:flex;justify-content:space-between;gap:8px;font-size:13px}.cat:hover{background:#ffffff09;color:var(--text)}.cat.active{background:#203324;color:var(--green2);box-shadow:inset 2px 0 var(--green)}.count{font-size:11px;color:#728174}.contenthead{display:flex;justify-content:space-between;align-items:end;gap:12px;margin:0 0 16px}.contenthead h2{font-size:21px;margin:0;letter-spacing:-.5px}.contenthead p{font-size:12px;color:var(--muted);margin:3px 0 0}.sort{background:var(--panel);border:1px solid var(--line);border-radius:9px;padding:8px 10px;color:var(--muted);font-size:12px}
-.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:13px}.card{position:relative;display:flex;flex-direction:column;min-height:185px;padding:17px;background:linear-gradient(145deg,#19231b,#141b16);border:1px solid var(--line);border-radius:14px;transition:.2s;overflow:hidden}.card:hover{transform:translateY(-3px);border-color:#608c62;box-shadow:0 12px 30px #0004}.cardtop{display:flex;justify-content:space-between;align-items:center;margin-bottom:14px}.favicon{width:35px;height:35px;border-radius:10px;background:#26392a;border:1px solid #39543d;display:grid;place-items:center;color:var(--green2);font-weight:850;font-size:13px}.tag{font-size:10px;color:#a6c5a7;background:#26392a;padding:4px 8px;border-radius:20px}.card h3{font-size:15px;margin:0 0 6px;letter-spacing:-.2px}.card p{font-size:12px;line-height:1.6;color:var(--muted);margin:0 0 15px;flex:1}.cardfoot{display:flex;align-items:center;justify-content:space-between;color:var(--green2);font-size:12px;font-weight:750}.external{font-size:15px}.empty{grid-column:1/-1;text-align:center;padding:55px 20px;border:1px dashed var(--line);border-radius:14px;color:var(--muted)}
-footer{border-top:1px solid #ffffff12;color:#718074;padding:25px 0 35px;font-size:12px}footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}.mobilecats{display:none}
-@media(max-width:1050px){.cards{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:720px){.wrap{width:min(100% - 28px,600px)}.nav{height:62px}.brand{font-size:17px}.hero{padding:44px 0 22px}h1{letter-spacing:-1.3px}.hero p{font-size:15px}.layout{display:block}.sidebar{display:none}.mobilecats{display:block;margin:0 0 18px}.mobilecats select{width:100%;background:var(--panel);border:1px solid var(--line);border-radius:10px;color:var(--text);padding:12px}.cards{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.card{padding:13px;min-height:185px}.card h3{font-size:14px}.card p{font-size:11px}.tag{font-size:9px}.contenthead h2{font-size:18px}}
-@media(max-width:430px){.cards{grid-template-columns:1fr}.card{min-height:150px}.card p{font-size:12px}.stats{gap:18px}.hero{padding-top:34px}.navright .hint{display:none}}
-</style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101810">
+  <meta name="description" content="MineNexus — Minecraft 資源、工具、伺服器與社群網站導引站。">
+  <title>MineNexus — Minecraft 導引站</title>
+  <link rel="icon" href="https://www.minecraft.net/content/dam/minecraftnet/games/minecraft/logos/GrassBlock.png">
+  <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
-<header><div class="wrap nav">
-<a class="brand" href="#"><span class="logo">▦</span><span>方塊指南<span style="color:var(--green)">.</span></span></a>
-<div class="navright"><span class="hint" style="font-size:12px;color:var(--muted)">Minecraft 資源索引</span><button class="pillbtn" id="langBtn" type="button">简体中文</button></div>
-</div></header>
-<main class="wrap">
-<section class="hero">
-<div class="eyebrow" id="eyebrow">THE MINECRAFT TOOLBOX</div>
-<h1 id="heroTitle">把你的 Minecraft 體驗，<br><span style="color:var(--green2)">再升級一個方塊。</span></h1>
-<p id="heroDesc">從生電計算、指令生成，到材質包、模組與地圖下載。<strong>好用的 Minecraft 網站，一站就能找到。</strong></p>
-<div class="stats"><div class="stat"><b id="totalCount">0</b><span id="statResources">項精選資源</span></div><div class="stat"><b id="categoryCount">0</b><span id="statCategories">個分類</span></div><div class="stat"><b>Java + Bedrock</b><span id="statEdition">涵蓋多種遊玩版本</span></div></div>
-</section>
-<div class="searchbar"><span class="searchicon">⌕</span><input id="search" type="search" placeholder="搜尋網站、工具或關鍵字…"><span style="font-size:11px;color:#718074;white-space:nowrap" id="searchHint">即時搜尋</span></div>
-<section class="layout">
-<aside class="sidebar"><div class="sidehead" id="sideLabel">BROWSE CATEGORIES</div><div class="catlist" id="catList"></div></aside>
-<div>
-<div class="mobilecats"><select id="mobileCat" aria-label="選擇分類"></select></div>
-<div class="contenthead"><div><h2 id="sectionTitle">全部資源</h2><p id="resultCount">正在整理資源…</p></div><span class="sort" id="sortLabel">依分類瀏覽</span></div>
-<div class="cards" id="cards"></div>
-</div>
-</section>
-</main>
-<footer><div class="wrap"><span id="footerText">方塊指南是非官方社群導引站，與 Mojang Studios / Microsoft 無隸屬關係。</span><span>Made for builders, players & redstone engineers.</span></div></footer>
-<script>
-const categories = [
-{id:"all",tw:"全部資源",cn:"全部资源"},
-{id:"redstone",tw:"生電與紅石",cn:"生电与红石"},
-{id:"commands",tw:"指令與資料包",cn:"指令与数据包"},
-{id:"packs",tw:"材質包與著色器",cn:"材质包与光影"},
-{id:"mods",tw:"模組與整合包",cn:"模组与整合包"},
-{id:"download",tw:"資源與地圖下載",cn:"资源与地图下载"},
-{id:"world",tw:"種子與地圖工具",cn:"种子与地图工具"},
-{id:"build",tw:"建築與美術工具",cn:"建筑与美术工具"},
-{id:"skin",tw:"皮膚與角色外觀",cn:"皮肤与角色外观"},
-{id:"server",tw:"伺服器與管理",cn:"服务器与管理"},
-{id:"wiki",tw:"百科與教學",cn:"百科与教程"}
-];
-const resources = [
-["Chunkbase","https://www.chunkbase.com/","world","種子地圖、史萊姆區塊與結構定位工具。","种子地图、史莱姆区块与结构定位工具。","CB"],
-["Seed Map","https://www.chunkbase.com/apps/seed-map","world","輸入世界種子，查看生態域、村莊及地形分布。","输入世界种子，查看生物群系、村庄及地形分布。","SM"],
-[" amidst","https://github.com/toolbox4minecraft/amidst","world","Java 版世界種子地圖檢視器，可定位村莊與要塞。","Java版世界种子地图查看器，可定位村庄与要塞。","AM"],
-["Misode Generators","https://misode.github.io/","commands","生成資料包 JSON、戰利品表、配方、世界生成設定等。","生成数据包 JSON、战利品表、配方、世界生成设置等。","MI"],
-["MCStacker","https://mcstacker.net/","commands","圖形化生成 /give、/summon 等指令與自訂物品。","图形化生成 /give、/summon 等指令与自定义物品。","MC"],
-["Minecraft Tools","https://minecraft.tools/","commands","提供指令、附魔、藥水、旗幟與多種遊戲計算工具。","提供指令、附魔、药水、旗帜与多种游戏计算工具。","MT"],
-["Minecraft JSON","https://minecraftjson.com/","commands","建立 tellraw、title 等文字元件與 JSON 指令。","创建 tellraw、title 等文本组件与 JSON 指令。","MJ"],
-["Datapack Hub","https://datapackhub.net/","commands","瀏覽與分享社群製作的 Minecraft 資料包。","浏览与分享社区制作的 Minecraft 数据包。","DH"],
-["Vanilla Tweaks","https://vanillatweaks.net/","packs","自選原版風格材質包、資料包與生存便利功能。","自选原版风格材质包、数据包与生存便利功能。","VT"],
-["Modrinth","https://modrinth.com/","mods","搜尋與下載模組、整合包、材質包、著色器及外掛。","搜索与下载模组、整合包、材质包、光影及插件。","MR"],
-["CurseForge","https://www.curseforge.com/minecraft","mods","大型模組與整合包平台，亦收錄地圖及材質包。","大型模组与整合包平台，也收录地图及材质包。","CF"],
-["Fabric","https://fabricmc.net/","mods","輕量模組載入器，提供安裝檔與開發文件。","轻量模组加载器，提供安装文件与开发文档。","FA"],
-["NeoForge","https://neoforged.net/","mods","Minecraft 模組載入器與開發生態系。","Minecraft 模组加载器与开发生态。","NF"],
-["Forge","https://files.minecraftforge.net/","mods","經典模組載入器，下載對應遊戲版本的 Forge。","经典模组加载器，下载对应游戏版本的 Forge。","FO"],
-["OptiFine","https://optifine.net/","packs","提供效能調整、高清材質支援與著色器功能。","提供性能调整、高清材质支持与光影功能。","OF"],
-["Iris Shaders","https://www.irisshaders.dev/","packs","為 Minecraft 提供高效能著色器載入支援。","为 Minecraft 提供高性能光影加载支持。","IR"],
-["Oculus","https://www.curseforge.com/minecraft/mc-mods/oculus","packs","Forge / NeoForge 生態常用的著色器模組。","Forge / NeoForge 生态常用的光影模组。","OC"],
-["Planet Minecraft","https://www.planetminecraft.com/","download","社群分享地圖、建築、皮膚、材質包與資料包。","社区分享地图、建筑、皮肤、材质包与数据包。","PM"],
-["Minecraft Maps","https://www.minecraftmaps.com/","download","下載冒險、生存、解謎、跑酷等玩家自製地圖。","下载冒险、生存、解谜、跑酷等玩家自制地图。","MM"],
-["Minecraft Schematics","https://www.minecraft-schematics.com/","download","分享與下載建築 schematic / litematic 類檔案。","分享与下载建筑 schematic / litematic 类文件。","MS"],
-["CurseForge Worlds","https://www.curseforge.com/minecraft/worlds","download","尋找可下載的 Minecraft 世界與冒險地圖。","寻找可下载的 Minecraft 世界与冒险地图。","CW"],
-["The Skindex","https://www.minecraftskins.com/","skin","搜尋、編輯及下載玩家皮膚，亦可分享作品。","搜索、编辑及下载玩家皮肤，也可分享作品。","SK"],
-["NameMC","https://namemc.com/","skin","查詢玩家名稱、皮膚歷史、披風與熱門造型。","查询玩家名称、皮肤历史、披风与热门造型。","NM"],
-["Nova Skin","https://minecraft.novaskin.me/","skin","線上皮膚編輯器，可預覽模型並製作壁紙。","在线皮肤编辑器，可预览模型并制作壁纸。","NS"],
-["Blockbench","https://www.blockbench.net/","build","製作低多邊形 3D 模型、動畫及 Minecraft 模組模型。","制作低多边形 3D 模型、动画及 Minecraft 模组模型。","BB"],
-["Plotz Model Generator","https://www.plotz.co.uk/","build","產生球體、橢球體等大型方塊建築的分層施工圖。","生成球体、椭球体等大型方块建筑的分层施工图。","PL"],
-["Spritecraft","https://www.autosaved.org/spritecraft","build","將圖片轉換成 Minecraft 方塊像素畫參考圖。","将图片转换成 Minecraft 方块像素画参考图。","SP"],
-["MapartCraft","https://rebane2001.com/mapartcraft/","build","將圖片轉換為地圖畫方案，計算材料與方塊配置。","将图片转换为地图画方案，计算材料与方块配置。","MP"],
-["Litematica","https://github.com/maruohon/litematica","build","以投影藍圖輔助建築，顯示材料需求與放置位置。","以投影蓝图辅助建筑，显示材料需求与放置位置。","LI"],
-["WorldEdit","https://enginehub.org/worldedit/","build","大型地形與建築編輯工具，支援複製、填充及選區操作。","大型地形与建筑编辑工具，支持复制、填充及选区操作。","WE"],
-["Amulet Editor","https://www.amuletmc.com/","build","跨版本、跨平台的 Minecraft 世界編輯器。","跨版本、跨平台的 Minecraft 世界编辑器。","AE"],
-["MCEdit Unified","https://www.mcedit.net/","build","經典 Minecraft 世界編輯工具（請留意版本相容性）。","经典 Minecraft 世界编辑工具（请留意版本兼容性）。","ME"],
-["Minecraft Wiki","https://minecraft.wiki/","wiki","查詢方塊、物品、生物、合成、機制與版本資料。","查询方块、物品、生物、合成、机制与版本资料。","MW"],
-["Minecraft 官方網站","https://www.minecraft.net/","wiki","官方遊戲資訊、更新公告、下載與新手指南。","官方游戏资讯、更新公告、下载与新手指南。","MC"],
-["DigMinecraft","https://www.digminecraft.com/","wiki","查詢合成配方、指令、遊戲教學與物品資料。","查询合成配方、指令、游戏教程与物品资料。","DG"],
-["技術 Minecraft Wiki","https://techmcdocs.github.io/","redstone","整理技術 Minecraft、生電機制與相關知識文件。","整理技术 Minecraft、生电机制与相关知识文档。","TM"],
-["Minecraft Technical Wiki","https://minecraft.wiki/w/Tutorials","redstone","查看遊戲機制與技術教學，適合深入研究生電。","查看游戏机制与技术教程，适合深入研究生电。","TW"],
-["Redstone Simulator","https://mordekai.tumblr.com/","redstone","紅石電路模擬與邏輯設計參考（部分功能或已過時）。","红石电路模拟与逻辑设计参考（部分功能可能已过时）。","RS"],
-["MC百科","https://www.mcmod.cn/","mods","中文 Minecraft 模組資料庫，查詢模組、整合包與教程。","中文 Minecraft 模组数据库，查询模组、整合包与教程。","百科"],
-["苦力怕論壇","https://klpbbs.com/","download","以基岩版為主的中文社群，分享附加包、地圖與資源。","以基岩版为主的中文社区，分享附加包、地图与资源。","苦力"],
-["MineBBS","https://www.minebbs.com/","server","中文 Minecraft 社群論壇，交流伺服器、插件與資源。","中文 Minecraft 社区论坛，交流服务器、插件与资源。","MB"],
-["Hangar","https://hangar.papermc.io/","server","PaperMC 官方插件平台，尋找伺服器插件。","PaperMC 官方插件平台，寻找服务器插件。","HA"],
-["SpigotMC","https://www.spigotmc.org/","server","Spigot 伺服器核心社群與插件資源平台。","Spigot 服务器核心社区与插件资源平台。","SP"],
-["PaperMC","https://papermc.io/","server","高效能 Minecraft Java 伺服器軟體與文件。","高性能 Minecraft Java 服务器软件与文档。","PA"],
-["Aternos","https://aternos.org/","server","免費 Minecraft 伺服器託管服務，適合朋友小型遊玩。","免费 Minecraft 服务器托管服务，适合朋友小型游玩。","AT"],
-["MCSrvStatus","https://mcsrvstat.us/","server","檢查 Minecraft 伺服器在線狀態、玩家數與版本。","检查 Minecraft 服务器在线状态、玩家数与版本。","ST"],
-["Chunky","https://chunky.llbit.se/","build","Minecraft 離線光線追蹤渲染器，可製作高品質場景圖。","Minecraft 离线光线追踪渲染器，可制作高质量场景图。","CH"],
-["Mineways","https://www.realtimerendering.com/erich/minecraft/public/mineways/","build","將 Minecraft 世界匯出成 3D 模型以供渲染或 3D 列印。","将 Minecraft 世界导出成 3D 模型以供渲染或 3D 打印。","MY"],
-["MCreator","https://mcreator.net/","mods","以圖形化介面製作模組、資料包與資源內容。","以图形化界面制作模组、数据包与资源内容。","MC"],
-["I18n Update","https://i18n-update.modrinth.com/","mods","協助整理 Minecraft 模組語言檔與翻譯內容。","协助整理 Minecraft 模组语言文件与翻译内容。","I18N"],
-["Minecraft Font Generator","https://www.minecraftfont.com/","build","產生 Minecraft 風格文字圖片，適合標題與伺服器美術。","生成 Minecraft 风格文字图片，适合标题与服务器美术。","字"],
-["Armor Trims","https://armortrims.com/","build","預覽盔甲紋飾圖案與材料搭配效果。","预览盔甲纹饰图案与材料搭配效果。","AT"],
-["Crafting Guide","https://www.minecraft-crafting.net/","wiki","快速查找常見物品的合成方式與配方。","快速查找常见物品的合成方式与配方。","CG"],
-["MC Tools","https://www.minecraft.tools/","redstone","包含座標換算、藥水、附魔與多種生存計算器。","包含坐标换算、药水、附魔与多种生存计算器。","MCT"]
-];
-const ui = {
-tw:{eyebrow:"THE MINECRAFT TOOLBOX",title:'把你的 Minecraft 體驗，<br><span style="color:var(--green2)">再升級一個方塊。</span>',desc:'從生電計算、指令生成，到材質包、模組與地圖下載。<strong>好用的 Minecraft 網站，一站就能找到。</strong>',resources:"項精選資源",categories:"個分類",edition:"涵蓋多種遊玩版本",side:"瀏覽分類",all:"全部資源",sort:"依分類瀏覽",search:"搜尋網站、工具或關鍵字…",hint:"即時搜尋",visit:"前往網站",none:"找不到符合條件的資源，試試其他關鍵字吧。",footer:"方塊指南是非官方社群導引站，與 Mojang Studios / Microsoft 無隸屬關係。",result:"項資源"},
-cn:{eyebrow:"THE MINECRAFT TOOLBOX",title:'让你的 Minecraft 体验，<br><span style="color:var(--green2)">再升级一个方块。</span>',desc:'从生电计算、指令生成，到材质包、模组与地图下载。<strong>好用的 Minecraft 网站，一站就能找到。</strong>',resources:"项精选资源",categories:"个分类",edition:"涵盖多种游戏版本",side:"浏览分类",all:"全部资源",sort:"按分类浏览",search:"搜索网站、工具或关键词…",hint:"即时搜索",visit:"前往网站",none:"找不到符合条件的资源，试试其他关键词吧。",footer:"方块指南是非官方社区导航站，与 Mojang Studios / Microsoft 无隶属关系。",result:"项资源"}
-};
-let lang="tw", selected="all", query="";
-const $=id=>document.getElementById(id);
-function tr(obj){return obj[lang]}
-function renderCats(){
- $("catList").innerHTML=categories.map(c=>`<button class="cat ${selected===c.id?'active':''}" data-id="${c.id}"><span>${tr(c)}</span><span class="count">${c.id==="all"?resources.length:resources.filter(r=>r[2]===c.id).length}</span></button>`).join("");
- $("mobileCat").innerHTML=categories.map(c=>`<option value="${c.id}" ${selected===c.id?'selected':''}>${tr(c)}</option>`).join("");
- document.querySelectorAll(".cat").forEach(b=>b.onclick=()=>{selected=b.dataset.id;render()});
-}
-function render(){
- const t=ui[lang];let filtered=resources.filter(r=>(selected==="all"||r[2]===selected)&&(!query||[r[0],r[1],r[3],r[4],...categories.filter(c=>c.id===r[2]).flatMap(c=>[c.tw,c.cn])].join(" ").toLowerCase().includes(query.toLowerCase())));
- renderCats();
- $("eyebrow").textContent=t.eyebrow;$("heroTitle").innerHTML=t.title;$("heroDesc").innerHTML=t.desc;
- $("totalCount").textContent=resources.length;$("categoryCount").textContent=categories.length-1;
- $("statResources").textContent=t.resources;$("statCategories").textContent=t.categories;$("statEdition").textContent=t.edition;
- $("sideLabel").textContent=t.side.toUpperCase();$("sectionTitle").textContent=tr(categories.find(c=>c.id===selected))||t.all;
- $("resultCount").textContent=`${filtered.length} ${t.result}`;$("sortLabel").textContent=t.sort;
- $("search").placeholder=t.search;$("searchHint").textContent=t.hint;$("footerText").textContent=t.footer;
- $("cards").innerHTML=filtered.length?filtered.map(r=>{let cat=categories.find(c=>c.id===r[2]);return `<a class="card" href="${r[1]}" target="_blank" rel="noopener noreferrer"><div class="cardtop"><span class="favicon">${r[5]}</span><span class="tag">${tr(cat)}</span></div><h3>${r[0].trim()}</h3><p>${lang==="tw"?r[3]:r[4]}</p><div class="cardfoot"><span>${t.visit}</span><span class="external">↗</span></div></a>`}).join(""):`<div class="empty">${t.none}</div>`;
-}
-$("search").addEventListener("input",e=>{query=e.target.value;render()});
-$("mobileCat").addEventListener("change",e=>{selected=e.target.value;render()});
-$("langBtn").addEventListener("click",()=>{lang=lang==="tw"?"cn":"tw";document.documentElement.lang=lang==="tw"?"zh-Hant":"zh-Hans";$("langBtn").textContent=lang==="tw"?"简体中文":"繁體中文";render()});
-render();
-</script>
-</body></html>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="MineNexus 首頁">
+      <span class="brand-icon">⛏</span>
+      <span>Mine<span class="brand-accent">Nexus</span></span>
+    </a>
+
+    <nav class="top-actions">
+      <button id="languageBtn" class="header-btn" type="button">简体中文</button>
+      <a class="header-btn submit-link"
+         href="https://github.com/jay1334550/MineNexus/issues/new"
+         target="_blank" rel="noopener noreferrer"
+         data-i18n="submit">＋ 投稿網站</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="hero-tag">THE MINECRAFT WEB DIRECTORY</div>
+      <h1>探索你的 <span>Minecraft</span> 世界</h1>
+      <p data-i18n="heroDesc">
+        收集實用的 Minecraft 網站、工具、資源與社群。
+      </p>
+
+      <div class="search-box">
+        <span class="search-icon">⌕</span>
+        <input id="searchInput" type="search"
+               placeholder="搜尋網站、工具或關鍵字……"
+               data-i18n-placeholder="searchPlaceholder">
+        <kbd>⌘ K</kbd>
+      </div>
+
+      <div class="hero-stats">
+        <div><strong id="siteCount">0</strong><span data-i18n="siteCount">個網站</span></div>
+        <div><strong id="categoryCount">0</strong><span data-i18n="categoryCount">個分類</span></div>
+        <div><strong>∞</strong><span data-i18n="freeLabel">自由探索</span></div>
+      </div>
+    </section>
+
+    <section class="toolbar">
+      <div class="section-heading">
+        <div>
+          <div class="eyebrow">DIRECTORY</div>
+          <h2 data-i18n="directory">網站總覽</h2>
+        </div>
+        <div class="view-switch" aria-label="顯示模式">
+          <button id="cardModeBtn" class="mode-btn active" type="button"
+                  title="一般模式">▦</button>
+          <button id="compactModeBtn" class="mode-btn" type="button"
+                  title="精簡模式">☷</button>
+        </div>
+      </div>
+
+      <div class="filter-row">
+        <div id="categoryFilters" class="category-filters">
+          <button class="filter-btn active" data-category="all" type="button"
+                  data-i18n="all">全部</button>
+        </div>
+
+        <div class="extra-filters">
+          <select id="editionFilter" aria-label="版本篩選">
+            <option value="all" data-i18n="allEditions">所有版本</option>
+            <option value="java">Java</option>
+            <option value="bedrock">Bedrock</option>
+            <option value="both" data-i18n="bothEditions">雙版本</option>
+          </select>
+
+          <button id="favoritesBtn" class="filter-btn" type="button"
+                  data-i18n="favorites">♡ 我的收藏</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="featuredSection" class="featured-section">
+      <div class="section-heading compact-heading">
+        <div>
+          <div class="eyebrow">FEATURED</div>
+          <h2 data-i18n="featured">精選推薦</h2>
+        </div>
+      </div>
+      <div id="featuredGrid" class="featured-grid"></div>
+    </section>
+
+    <section class="directory-section">
+      <div class="results-heading">
+        <h2 id="resultsTitle" data-i18n="allSites">全部網站</h2>
+        <span id="resultsCount" class="results-count">0 個結果</span>
+      </div>
+
+      <div id="websiteGrid" class="website-grid">
+        <div class="loading">正在載入網站……</div>
+      </div>
+
+      <div id="emptyState" class="empty-state" hidden>
+        <div class="empty-icon">⌕</div>
+        <h3 data-i18n="noResults">找不到符合條件的網站</h3>
+        <p data-i18n="tryAgain">試試其他關鍵字或篩選條件。</p>
+        <button id="resetFiltersBtn" class="primary-btn" type="button"
+                data-i18n="reset">重設篩選</button>
+      </div>
+    </section>
+
+    <section class="contribute">
+      <div class="contribute-icon">✦</div>
+      <div>
+        <h2 data-i18n="contributeTitle">發現了好用的 Minecraft 網站？</h2>
+        <p data-i18n="contributeDesc">分享給大家，讓 MineNexus 收錄更多優質資源。</p>
+      </div>
+      <a href="https://github.com/jay1334550/MineNexus/issues/new"
+         target="_blank" rel="noopener noreferrer"
+         class="primary-btn" data-i18n="submitNow">立即投稿 ↗</a>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <a class="footer-brand" href="#">⛏ MineNexus</a>
+    <p data-i18n="footerDesc">Minecraft 網站導引站 · 由玩家共同探索</p>
+    <p class="contact">
+      <span data-i18n="contact">聯絡我們：</span>
+      <a href="mailto:jay13345@protonmail.com">jay13345@protonmail.com</a>
+    </p>
+    <p class="copyright">© <span id="year"></span> MineNexus. Not affiliated with Mojang or Microsoft.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
