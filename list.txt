@@ -27,6 +27,27 @@ https://www.fontspace.com/category/minecraft
 https://www.armortrims.com/
 https://bluemap.bluecolored.de/
 https://mcpedl.com/
+https://www.mcschematic.top/
+https://redenmc.com/
+https://abfielder.com/
+https://www.minemev.com/
+https://u-u.life/nbs/
+https://mcpixelart.com/
+https://github.com/Querz/mcaselector
+https://minecraft-heads.com/
+https://minecraft.novaskin.me/wallpapers
+https://mcgif.cn/
+https://mcstatus.io/
+https://mclo.gs/
+https://www.chunker.app/
+https://www.mcimg.com/
+https://www.minegraph.cn/
+https://www.mcappx.com/
+https://amosgame.com/athumbnail/
+https://openstmc.com/
+https://yuimc.com/
+https://github.com/LanLin225/MinecraftWebpageparticleeffectmaker
+
 
 論壇
 https://www.minebbs.com/
@@ -40,7 +61,10 @@ https://techmcdocs.github.io/
 https://minecraft.wiki/w/Tutorials
 https://www.mcmod.cn/
 
-
+硬核
+https://badel2.github.io/slime_seed_finder/slime.html
+https://coordsfinder.com/
+https://dupedb.net/home
 
 mod
 https://optifine.net/home
