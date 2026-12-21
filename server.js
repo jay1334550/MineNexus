@@ -6,7 +6,6 @@ const files = {
   "/": ["index.html", "text/html; charset=utf-8"],
   "/index.html": ["index.html", "text/html; charset=utf-8"],
   "/app.js": ["app.js", "text/javascript; charset=utf-8"],
-  "/Favicon.png": ["Favicon.png", "image/png"],
   "/LICENSE.txt": ["LICENSE.txt", "text/plain; charset=utf-8"],
   "/resources.json": ["resources.json", "application/json; charset=utf-8"]
 };
