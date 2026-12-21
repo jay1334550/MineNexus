@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#101810">
+<link rel="icon" type="image/png" href="./Favicon.png">
+<meta name="description" content="Minecraft 玩家必備網站與線上工具導引站，收錄生電、指令、材質包、模組、地圖、伺服器等資源。">
+<title>方塊指南 — Minecraft 資源導引站</title>
+<style>
+:root{color-scheme:dark;--bg:#0d120f;--panel:#141c16;--panel2:#19241b;--line:#29372c;--text:#edf4ed;--muted:#9aab9d;--green:#8be28b;--green2:#b8f5a8;--lime:#d2f58c;--shadow:0 18px 50px #0005}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 80% -10%,#28452b66,transparent 38%),var(--bg);color:var(--text);font:15px/1.65 Inter,"Noto Sans TC","Microsoft JhengHei",system-ui,sans-serif}
+a{color:inherit;text-decoration:none}button,input{font:inherit}.wrap{width:min(1220px,calc(100% - 40px));margin:auto}
+header{position:sticky;top:0;z-index:10;background:#0d120fe8;backdrop-filter:blur(16px);border-bottom:1px solid #ffffff12}
+.nav{height:72px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{display:flex;align-items:center;gap:11px;font-weight:850;letter-spacing:-.5px;font-size:19px}.logo{width:34px;height:34px;border-radius:10px;background:linear-gradient(145deg,#b8f5a8,#4a9d55);display:grid;place-items:center;color:#102014;font-size:20px;box-shadow:0 5px 18px #76d77c44}.navright{display:flex;align-items:center;gap:10px}.pillbtn{border:1px solid var(--line);background:var(--panel);color:var(--text);padding:8px 13px;border-radius:10px;cursor:pointer}.pillbtn:hover{border-color:#7fcf7f;color:var(--green2)}
+.hero{padding:65px 0 36px}.eyebrow{display:inline-flex;gap:8px;align-items:center;color:var(--green2);font-size:12px;font-weight:800;letter-spacing:1.4px;text-transform:uppercase}.eyebrow:before{content:"";width:20px;height:2px;background:var(--green)}h1{font-size:clamp(34px,5vw,58px);line-height:1.12;letter-spacing:-2px;margin:15px 0 16px;max-width:760px}.hero p{color:var(--muted);font-size:17px;max-width:680px;margin:0}.hero strong{color:var(--green2)}
+.stats{display:flex;gap:28px;margin-top:27px;flex-wrap:wrap}.stat b{display:block;font-size:21px;color:var(--green2)}.stat span{font-size:12px;color:var(--muted)}
+.searchbar{display:flex;align-items:center;gap:12px;margin:28px 0 24px;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:0 16px;box-shadow:var(--shadow)}.searchbar input{width:100%;background:transparent;border:0;outline:0;color:var(--text);padding:16px 0;font-size:15px}.searchbar input::placeholder{color:#718074}.searchicon{font-size:19px;color:var(--green)}
+.layout{display:grid;grid-template-columns:230px minmax(0,1fr);gap:28px;padding-bottom:80px}.sidebar{position:sticky;top:96px;align-self:start}.sidehead{font-size:11px;color:#77867a;letter-spacing:1.4px;font-weight:800;margin:5px 0 12px}.catlist{display:grid;gap:5px}.cat{border:0;text-align:left;background:transparent;color:var(--muted);padding:10px 12px;border-radius:9px;cursor:pointer;display:flex;justify-content:space-between;gap:8px;font-size:13px}.cat:hover{background:#ffffff09;color:var(--text)}.cat.active{background:#203324;color:var(--green2);box-shadow:inset 2px 0 var(--green)}.count{font-size:11px;color:#728174}.contenthead{display:flex;justify-content:space-between;align-items:end;gap:12px;margin:0 0 16px}.contenthead h2{font-size:21px;margin:0;letter-spacing:-.5px}.contenthead p{font-size:12px;color:var(--muted);margin:3px 0 0}.sort{background:var(--panel);border:1px solid var(--line);border-radius:9px;padding:8px 10px;color:var(--muted);font-size:12px}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:13px}.card{position:relative;display:flex;flex-direction:column;min-height:185px;padding:17px;background:linear-gradient(145deg,#19231b,#141b16);border:1px solid var(--line);border-radius:14px;transition:.2s;overflow:hidden}.card:hover{transform:translateY(-3px);border-color:#608c62;box-shadow:0 12px 30px #0004}.cardtop{display:flex;justify-content:space-between;align-items:center;margin-bottom:14px}.favicon{width:35px;height:35px;border-radius:10px;background:#26392a;border:1px solid #39543d;display:grid;place-items:center;color:var(--green2);font-weight:850;font-size:13px}.tag{font-size:10px;color:#a6c5a7;background:#26392a;padding:4px 8px;border-radius:20px}.card h3{font-size:15px;margin:0 0 6px;letter-spacing:-.2px}.card p{font-size:12px;line-height:1.6;color:var(--muted);margin:0 0 15px;flex:1}.cardfoot{display:flex;align-items:center;justify-content:space-between;color:var(--green2);font-size:12px;font-weight:750}.external{font-size:15px}.empty{grid-column:1/-1;text-align:center;padding:55px 20px;border:1px dashed var(--line);border-radius:14px;color:var(--muted)}
+footer{border-top:1px solid #ffffff12;color:#718074;padding:25px 0 35px;font-size:12px}footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}.mobilecats{display:none}
+@media(max-width:1050px){.cards{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:720px){.wrap{width:min(100% - 28px,600px)}.nav{height:62px}.brand{font-size:17px}.hero{padding:44px 0 22px}h1{letter-spacing:-1.3px}.hero p{font-size:15px}.layout{display:block}.sidebar{display:none}.mobilecats{display:block;margin:0 0 18px}.mobilecats select{width:100%;background:var(--panel);border:1px solid var(--line);border-radius:10px;color:var(--text);padding:12px}.cards{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.card{padding:13px;min-height:185px}.card h3{font-size:14px}.card p{font-size:11px}.tag{font-size:9px}.contenthead h2{font-size:18px}}
+@media(max-width:430px){.cards{grid-template-columns:1fr}.card{min-height:150px}.card p{font-size:12px}.stats{gap:18px}.hero{padding-top:34px}.navright .hint{display:none}}
+.cardtools{display:flex;align-items:center;gap:7px}.favorite{display:grid;place-items:center;width:30px;height:30px;padding:0;border:1px solid var(--line);border-radius:9px;background:var(--panel);color:var(--muted);font-size:19px;line-height:1;cursor:pointer}.favorite:hover,.favorite.saved{color:var(--lime);border-color:#698257}.favorite:focus-visible,.cardfoot:focus-visible,.cat:focus-visible{outline:2px solid var(--green);outline-offset:3px}.cardfoot:after{content:"";position:absolute;inset:0}.favorite{position:relative;z-index:1}
+.favicon{position:relative;overflow:hidden}.site-icon{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:#26392a;padding:4px}.site-icon[hidden]{display:none}.logo{overflow:hidden}.logo img{width:100%;height:100%;object-fit:cover}footer a:hover{color:var(--green2)}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+<a class="brand" href="#"><span class="logo"><img src="./Favicon.png" alt=""></span><span>方塊指南<span style="color:var(--green)">.</span></span></a>
+<div class="navright"><span class="hint" style="font-size:12px;color:var(--muted)">Minecraft 資源索引</span><button class="pillbtn" id="langBtn" type="button">简体中文</button></div>
+</div></header>
+<main class="wrap">
+<section class="hero">
+<div class="eyebrow" id="eyebrow">THE MINECRAFT TOOLBOX</div>
+<h1 id="heroTitle">把你的 Minecraft 體驗，<br><span style="color:var(--green2)">再升級一個方塊。</span></h1>
+<p id="heroDesc">從生電計算、指令生成，到材質包、模組與地圖下載。<strong>好用的 Minecraft 網站，一站就能找到。</strong></p>
+<div class="stats"><div class="stat"><b id="totalCount">0</b><span id="statResources">項精選資源</span></div><div class="stat"><b id="categoryCount">0</b><span id="statCategories">個分類</span></div><div class="stat"><b>Java + Bedrock</b><span id="statEdition">涵蓋多種遊玩版本</span></div></div>
+</section>
+<div class="searchbar"><span class="searchicon">⌕</span><input id="search" type="search" placeholder="搜尋網站、工具或關鍵字…"><span style="font-size:11px;color:#718074;white-space:nowrap" id="searchHint">即時搜尋</span></div>
+<section class="layout">
+<aside class="sidebar"><div class="sidehead" id="sideLabel">BROWSE CATEGORIES</div><div class="catlist" id="catList"></div></aside>
+<div>
+<div class="mobilecats"><select id="mobileCat" aria-label="選擇分類"></select></div>
+<div class="contenthead"><div><h2 id="sectionTitle">全部資源</h2><p id="resultCount">正在整理資源…</p></div><span class="sort" id="sortLabel">依分類瀏覽</span></div>
+<div class="cards" id="cards"></div>
+</div>
+</section>
+</main>
+<footer><div class="wrap"><span id="footerText">方塊指南是非官方社群導引站，與 Mojang Studios / Microsoft 無隸屬關係。</span><span><a href="./LICENSE.txt">MITNC-1.0</a> · Made for builders, players & redstone engineers.</span></div></footer>
+<script src="./app.js" defer></script>
+</body></html>

@@ -1,0 +1,662 @@
+[
+  {
+    "name": "Chunkbase Seed Map",
+    "url": "https://www.chunkbase.com/apps/seed-map",
+    "category": "world",
+    "description": {
+      "cn": "依世界种子查看生态域与结构分布。",
+      "tw": "依世界種子查看生態域與結構分布。"
+    },
+    "icon": "SM"
+  },
+  {
+    "name": "Misode Generators",
+    "url": "https://misode.github.io/",
+    "category": "commands",
+    "description": {
+      "cn": "产生资料包 JSON、配方与世界生成设定。",
+      "tw": "產生資料包 JSON、配方與世界生成設定。"
+    },
+    "icon": "MI"
+  },
+  {
+    "name": "MCStacker",
+    "url": "https://mcstacker.net/",
+    "category": "commands",
+    "description": {
+      "cn": "图形化产生物品、生物等游戏指令。",
+      "tw": "圖形化產生物品、生物等遊戲指令。"
+    },
+    "icon": "MC"
+  },
+  {
+    "name": "Minecraft Tools",
+    "url": "https://minecraft.tools/en/",
+    "category": "commands",
+    "description": {
+      "cn": "产生指令、药水与旗帜，使用各种游戏计算工具。",
+      "tw": "產生指令、藥水與旗幟，使用各種遊戲計算工具。"
+    },
+    "icon": "MT"
+  },
+  {
+    "name": "Minecraft JSON",
+    "url": "https://www.minecraftjson.com/",
+    "category": "commands",
+    "description": {
+      "cn": "建立 Minecraft JSON 文字元件。",
+      "tw": "建立 Minecraft JSON 文字元件。"
+    },
+    "icon": "MJ"
+  },
+  {
+    "name": "Datapack Hub",
+    "url": "https://datapackhub.net/",
+    "category": "commands",
+    "description": {
+      "cn": "浏览社群制作的资料包。",
+      "tw": "瀏覽社群製作的資料包。"
+    },
+    "icon": "DH"
+  },
+  {
+    "name": "Vanilla Tweaks",
+    "url": "https://vanillatweaks.net/",
+    "category": "packs",
+    "description": {
+      "cn": "自选原版风格材质包与资料包。",
+      "tw": "自選原版風格材質包與資料包。"
+    },
+    "icon": "VT"
+  },
+  {
+    "name": "Modrinth",
+    "url": "https://modrinth.com/",
+    "category": "mods",
+    "description": {
+      "cn": "搜寻模组、整合包、材质包与着色器。",
+      "tw": "搜尋模組、整合包、材質包與著色器。"
+    },
+    "icon": "MR"
+  },
+  {
+    "name": "CurseForge",
+    "url": "https://www.curseforge.com/minecraft",
+    "category": "mods",
+    "description": {
+      "cn": "浏览 Minecraft 模组与整合包。",
+      "tw": "瀏覽 Minecraft 模組與整合包。"
+    },
+    "icon": "CF"
+  },
+  {
+    "name": "Planet Minecraft",
+    "url": "https://www.planetminecraft.com/",
+    "category": "download",
+    "description": {
+      "cn": "分享地图、建筑、皮肤与材质包。",
+      "tw": "分享地圖、建築、皮膚與材質包。"
+    },
+    "icon": "PM"
+  },
+  {
+    "name": "Minecraft Maps",
+    "url": "https://www.minecraftmaps.com/",
+    "category": "download",
+    "description": {
+      "cn": "下载冒险、生存与解谜地图。",
+      "tw": "下載冒險、生存與解謎地圖。"
+    },
+    "icon": "MM"
+  },
+  {
+    "name": "Minecraft Schematics",
+    "url": "https://www.minecraft-schematics.com/",
+    "category": "download",
+    "description": {
+      "cn": "浏览与下载建筑蓝图。",
+      "tw": "瀏覽與下載建築藍圖。"
+    },
+    "icon": "MS"
+  },
+  {
+    "name": "The Skindex",
+    "url": "https://www.minecraftskins.com/",
+    "category": "skin",
+    "description": {
+      "cn": "搜寻、编辑与分享玩家皮肤。",
+      "tw": "搜尋、編輯與分享玩家皮膚。"
+    },
+    "icon": "SK"
+  },
+  {
+    "name": "NameMC",
+    "url": "https://zh-tw.namemc.com/",
+    "category": "skin",
+    "description": {
+      "cn": "查询玩家名称与皮肤资讯。",
+      "tw": "查詢玩家名稱與皮膚資訊。"
+    },
+    "icon": "NM"
+  },
+  {
+    "name": "Nova Skin",
+    "url": "https://minecraft.novaskin.me/",
+    "category": "skin",
+    "description": {
+      "cn": "线上编辑 Minecraft 皮肤。",
+      "tw": "線上編輯 Minecraft 皮膚。"
+    },
+    "icon": "NS"
+  },
+  {
+    "name": "Blockbench",
+    "url": "https://blockbench.net/",
+    "category": "build",
+    "description": {
+      "cn": "制作低多边形模型与动画。",
+      "tw": "製作低多邊形模型與動畫。"
+    },
+    "icon": "BB"
+  },
+  {
+    "name": "Spritecraft",
+    "url": "https://autosaved.org/spritecraft",
+    "category": "build",
+    "description": {
+      "cn": "将图片转换为方块像素画参考图。",
+      "tw": "將圖片轉換為方塊像素畫參考圖。"
+    },
+    "icon": "SP"
+  },
+  {
+    "name": "MapartCraft",
+    "url": "https://rebane2001.com/mapartcraft/",
+    "category": "build",
+    "description": {
+      "cn": "将图片转换为地图画方案。",
+      "tw": "將圖片轉換為地圖畫方案。"
+    },
+    "icon": "MP"
+  },
+  {
+    "name": "WorldEdit",
+    "url": "https://enginehub.org/worldedit",
+    "category": "build",
+    "description": {
+      "cn": "使用选区、复制与填充工具编辑世界。",
+      "tw": "使用選區、複製與填充工具編輯世界。"
+    },
+    "icon": "WE"
+  },
+  {
+    "name": "Hangar",
+    "url": "https://hangar.papermc.io/",
+    "category": "server",
+    "description": {
+      "cn": "浏览 PaperMC 伺服器外挂。",
+      "tw": "瀏覽 PaperMC 伺服器外掛。"
+    },
+    "icon": "HA"
+  },
+  {
+    "name": "Aternos",
+    "url": "https://aternos.org/:zh-TW/",
+    "category": "server",
+    "description": {
+      "cn": "建立与管理 Minecraft 游戏伺服器。",
+      "tw": "建立與管理 Minecraft 遊戲伺服器。"
+    },
+    "icon": "AT"
+  },
+  {
+    "name": "Minecraft Server Status",
+    "url": "https://mcsrvstat.us/",
+    "category": "server",
+    "description": {
+      "cn": "查询伺服器状态与玩家数量。",
+      "tw": "查詢伺服器狀態與玩家數量。"
+    },
+    "icon": "ST"
+  },
+  {
+    "name": "Chunky",
+    "url": "https://chunky-dev.github.io/docs/",
+    "category": "build",
+    "description": {
+      "cn": "查看 Minecraft 场景渲染工具文件。",
+      "tw": "查看 Minecraft 場景渲染工具文件。"
+    },
+    "icon": "CH"
+  },
+  {
+    "name": "Mineways",
+    "url": "https://www.realtimerendering.com/erich/minecraft/public/mineways/",
+    "category": "build",
+    "description": {
+      "cn": "将世界汇出为 3D 模型。",
+      "tw": "將世界匯出為 3D 模型。"
+    },
+    "icon": "MY"
+  },
+  {
+    "name": "MCreator",
+    "url": "https://mcreator.net/",
+    "category": "mods",
+    "description": {
+      "cn": "以图形介面制作模组与游戏内容。",
+      "tw": "以圖形介面製作模組與遊戲內容。"
+    },
+    "icon": "MC"
+  },
+  {
+    "name": "FontSpace",
+    "url": "https://www.fontspace.com/category/minecraft",
+    "category": "build",
+    "description": {
+      "cn": "浏览 Minecraft 风格字型。",
+      "tw": "瀏覽 Minecraft 風格字型。"
+    },
+    "icon": "FS"
+  },
+  {
+    "name": "Armor Trims",
+    "url": "https://www.armortrims.com/",
+    "category": "skin",
+    "description": {
+      "cn": "预览盔甲纹饰与材料搭配。",
+      "tw": "預覽盔甲紋飾與材料搭配。"
+    },
+    "icon": "AT"
+  },
+  {
+    "name": "BlueMap",
+    "url": "https://bluemap.bluecolored.de/",
+    "category": "world",
+    "description": {
+      "cn": "将 Minecraft 世界呈现为可浏览的 3D 地图。",
+      "tw": "將 Minecraft 世界呈現為可瀏覽的 3D 地圖。"
+    },
+    "icon": "BM"
+  },
+  {
+    "name": "MCPEDL",
+    "url": "https://mcpedl.com/",
+    "category": "download",
+    "description": {
+      "cn": "浏览基岩版地图、附加包与资源。",
+      "tw": "瀏覽基岩版地圖、附加包與資源。"
+    },
+    "icon": "PD"
+  },
+  {
+    "name": "MC Schematic",
+    "url": "https://www.mcschematic.top/",
+    "category": "build",
+    "description": {
+      "cn": "浏览 Minecraft 建筑蓝图工具。",
+      "tw": "瀏覽 Minecraft 建築藍圖工具。"
+    },
+    "icon": "MS"
+  },
+  {
+    "name": "Reden",
+    "url": "https://redenmc.com/",
+    "category": "redstone",
+    "description": {
+      "cn": "查看技术型 Minecraft 相关工具与资讯。",
+      "tw": "查看技術型 Minecraft 相關工具與資訊。"
+    },
+    "icon": "RE"
+  },
+  {
+    "name": "Abfielder",
+    "url": "https://abfielder.com/",
+    "category": "download",
+    "description": {
+      "cn": "浏览 Minecraft 建筑与地图作品。",
+      "tw": "瀏覽 Minecraft 建築與地圖作品。"
+    },
+    "icon": "AB"
+  },
+  {
+    "name": "MineMEV",
+    "url": "https://www.minemev.com/",
+    "category": "build",
+    "description": {
+      "cn": "浏览 Minecraft 建筑相关资源。",
+      "tw": "瀏覽 Minecraft 建築相關資源。"
+    },
+    "icon": "ME"
+  },
+  {
+    "name": "Note Block Studio Online",
+    "url": "https://u-u.life/nbs/",
+    "category": "redstone",
+    "description": {
+      "cn": "使用线上音符盒音乐编辑工具。",
+      "tw": "使用線上音符盒音樂編輯工具。"
+    },
+    "icon": "NB"
+  },
+  {
+    "name": "MC Pixel Art",
+    "url": "https://mcpixelart.com/",
+    "category": "build",
+    "description": {
+      "cn": "制作 Minecraft 像素画参考。",
+      "tw": "製作 Minecraft 像素畫參考。"
+    },
+    "icon": "PA"
+  },
+  {
+    "name": "MCA Selector",
+    "url": "https://github.com/Querz/mcaselector",
+    "category": "world",
+    "description": {
+      "cn": "检视与编辑世界区块。",
+      "tw": "檢視與編輯世界區塊。"
+    },
+    "icon": "MA"
+  },
+  {
+    "name": "Minecraft Heads",
+    "url": "https://minecraft-heads.com/",
+    "category": "skin",
+    "description": {
+      "cn": "浏览玩家头颅造型与装饰。",
+      "tw": "瀏覽玩家頭顱造型與裝飾。"
+    },
+    "icon": "MH"
+  },
+  {
+    "name": "Nova Skin Wallpapers",
+    "url": "https://minecraft.novaskin.me/wallpapers",
+    "category": "skin",
+    "description": {
+      "cn": "浏览与制作 Minecraft 角色桌布。",
+      "tw": "瀏覽與製作 Minecraft 角色桌布。"
+    },
+    "icon": "NW"
+  },
+  {
+    "name": "MCGIF",
+    "url": "https://mcgif.cn/",
+    "category": "build",
+    "description": {
+      "cn": "浏览 Minecraft 动态影像相关工具。",
+      "tw": "瀏覽 Minecraft 動態影像相關工具。"
+    },
+    "icon": "MG"
+  },
+  {
+    "name": "MCStatus",
+    "url": "https://mcstatus.io/",
+    "category": "server",
+    "description": {
+      "cn": "查询 Minecraft 伺服器状态。",
+      "tw": "查詢 Minecraft 伺服器狀態。"
+    },
+    "icon": "MS"
+  },
+  {
+    "name": "mclo.gs",
+    "url": "https://mclo.gs/",
+    "category": "server",
+    "description": {
+      "cn": "分享与检视 Minecraft 游戏纪录。",
+      "tw": "分享與檢視 Minecraft 遊戲紀錄。"
+    },
+    "icon": "LG"
+  },
+  {
+    "name": "Chunker",
+    "url": "https://www.chunker.app/",
+    "category": "world",
+    "description": {
+      "cn": "转换 Java 与基岩版世界格式。",
+      "tw": "轉換 Java 與基岩版世界格式。"
+    },
+    "icon": "CK"
+  },
+  {
+    "name": "MCIMG",
+    "url": "https://www.mcimg.com/",
+    "category": "build",
+    "description": {
+      "cn": "浏览 Minecraft 图像相关工具。",
+      "tw": "瀏覽 Minecraft 圖像相關工具。"
+    },
+    "icon": "IM"
+  },
+  {
+    "name": "Minegraph",
+    "url": "https://www.minegraph.cn/",
+    "category": "build",
+    "description": {
+      "cn": "浏览 Minecraft 图形与美术工具。",
+      "tw": "瀏覽 Minecraft 圖形與美術工具。"
+    },
+    "icon": "MG"
+  },
+  {
+    "name": "MCAppX",
+    "url": "https://www.mcappx.com/",
+    "category": "download",
+    "description": {
+      "cn": "浏览 Minecraft 游戏资源。",
+      "tw": "瀏覽 Minecraft 遊戲資源。"
+    },
+    "icon": "AX"
+  },
+  {
+    "name": "AThumbnail",
+    "url": "https://amosgame.com/athumbnail/",
+    "category": "build",
+    "description": {
+      "cn": "制作缩图与影像素材。",
+      "tw": "製作縮圖與影像素材。"
+    },
+    "icon": "AT"
+  },
+  {
+    "name": "OpenSTMC",
+    "url": "https://openstmc.com/",
+    "category": "build",
+    "description": {
+      "cn": "浏览 Minecraft 建造相关工具。",
+      "tw": "瀏覽 Minecraft 建造相關工具。"
+    },
+    "icon": "OS"
+  },
+  {
+    "name": "YuiMC",
+    "url": "https://yuimc.com/",
+    "category": "commands",
+    "description": {
+      "cn": "浏览 Minecraft 线上工具。",
+      "tw": "瀏覽 Minecraft 線上工具。"
+    },
+    "icon": "YU"
+  },
+  {
+    "name": "Minecraft Webpage Particle Effect Maker",
+    "url": "https://github.com/LanLin225/MinecraftWebpageparticleeffectmaker",
+    "category": "commands",
+    "description": {
+      "cn": "制作网页版 Minecraft 粒子效果。",
+      "tw": "製作網頁版 Minecraft 粒子效果。"
+    },
+    "icon": "PE"
+  },
+  {
+    "name": "Minecraft Search 指令產生器",
+    "url": "https://minecraftsearch.com/zh-TW/%E5%B7%A5%E5%85%B7/%E6%8C%87%E4%BB%A4%E7%94%A2%E7%94%9F%E5%99%A8",
+    "category": "commands",
+    "description": {
+      "cn": "使用中文介面产生游戏指令。",
+      "tw": "使用中文介面產生遊戲指令。"
+    },
+    "icon": "MS"
+  },
+  {
+    "name": "MCSOG 指令工具",
+    "url": "https://mcsog.ndpreforged.com/zh-tw/tools/commands",
+    "category": "commands",
+    "description": {
+      "cn": "浏览中文 Minecraft 指令工具。",
+      "tw": "瀏覽中文 Minecraft 指令工具。"
+    },
+    "icon": "CS"
+  },
+  {
+    "name": "MineBBS",
+    "url": "https://www.minebbs.com/",
+    "category": "community",
+    "description": {
+      "cn": "中文 Minecraft 社群与资源论坛。",
+      "tw": "中文 Minecraft 社群與資源論壇。"
+    },
+    "icon": "MB"
+  },
+  {
+    "name": "苦力怕論壇",
+    "url": "https://klpbbs.com/",
+    "category": "community",
+    "description": {
+      "cn": "中文基岩版社群与资源论坛。",
+      "tw": "中文基岩版社群與資源論壇。"
+    },
+    "icon": "苦力"
+  },
+  {
+    "name": "Minecraft Forum",
+    "url": "https://www.minecraftforum.net/",
+    "category": "community",
+    "description": {
+      "cn": "讨论 Minecraft 与分享社群作品。",
+      "tw": "討論 Minecraft 與分享社群作品。"
+    },
+    "icon": "MF"
+  },
+  {
+    "name": "Minecraft Wiki",
+    "url": "https://minecraft.wiki/",
+    "category": "wiki",
+    "description": {
+      "cn": "查询方块、物品、机制与版本资料。",
+      "tw": "查詢方塊、物品、機制與版本資料。"
+    },
+    "icon": "MW"
+  },
+  {
+    "name": "DigMinecraft",
+    "url": "https://www.digminecraft.com/",
+    "category": "wiki",
+    "description": {
+      "cn": "查询合成配方、指令与游戏教学。",
+      "tw": "查詢合成配方、指令與遊戲教學。"
+    },
+    "icon": "DG"
+  },
+  {
+    "name": "Technical Minecraft Docs",
+    "url": "https://techmcdocs.github.io/",
+    "category": "wiki",
+    "description": {
+      "cn": "查阅技术 Minecraft 机制文件。",
+      "tw": "查閱技術 Minecraft 機制文件。"
+    },
+    "icon": "TD"
+  },
+  {
+    "name": "Minecraft Wiki Tutorials",
+    "url": "https://minecraft.wiki/w/Tutorials",
+    "category": "wiki",
+    "description": {
+      "cn": "浏览 Minecraft 教学与游玩指南。",
+      "tw": "瀏覽 Minecraft 教學與遊玩指南。"
+    },
+    "icon": "WT"
+  },
+  {
+    "name": "MC百科",
+    "url": "https://www.mcmod.cn/",
+    "category": "mods",
+    "description": {
+      "cn": "查询中文模组资料与整合包。",
+      "tw": "查詢中文模組資料與整合包。"
+    },
+    "icon": "百科"
+  },
+  {
+    "name": "Slime Seed Finder",
+    "url": "https://badel2.github.io/slime_seed_finder/slime.html",
+    "category": "hardcore",
+    "description": {
+      "cn": "使用史莱姆区块种子查找工具。",
+      "tw": "使用史萊姆區塊種子查找工具。"
+    },
+    "icon": "SL"
+  },
+  {
+    "name": "Coords Finder",
+    "url": "https://coordsfinder.com/",
+    "category": "hardcore",
+    "description": {
+      "cn": "使用座标查找与换算工具。",
+      "tw": "使用座標查找與換算工具。"
+    },
+    "icon": "CO"
+  },
+  {
+    "name": "DupeDB",
+    "url": "https://dupedb.net/home",
+    "category": "hardcore",
+    "description": {
+      "cn": "浏览生存技术相关资料。",
+      "tw": "瀏覽生存技術相關資料。"
+    },
+    "icon": "DB"
+  },
+  {
+    "name": "OptiFine",
+    "url": "https://optifine.net/home",
+    "category": "packs",
+    "description": {
+      "cn": "提供画面设定与材质、着色器支援。",
+      "tw": "提供畫面設定與材質、著色器支援。"
+    },
+    "icon": "OF"
+  },
+  {
+    "name": "Iris Shaders",
+    "url": "https://www.irisshaders.dev/",
+    "category": "packs",
+    "description": {
+      "cn": "为 Minecraft 提供着色器载入支援。",
+      "tw": "為 Minecraft 提供著色器載入支援。"
+    },
+    "icon": "IR"
+  },
+  {
+    "name": "I18n Update Mod",
+    "url": "https://www.curseforge.com/minecraft/mc-mods/i18nupdatemod",
+    "category": "mods",
+    "description": {
+      "cn": "查看模组翻译更新工具。",
+      "tw": "查看模組翻譯更新工具。"
+    },
+    "icon": "I18N"
+  },
+  {
+    "name": "Sodium",
+    "url": "https://modrinth.com/mod/sodium",
+    "category": "mods",
+    "description": {
+      "cn": "查看 Minecraft 渲染效能最佳化模组。",
+      "tw": "查看 Minecraft 渲染效能最佳化模組。"
+    },
+    "icon": "SO"
+  }
+]
