@@ -292,7 +292,7 @@
   {
     "name": "MC Schematic",
     "url": "https://www.mcschematic.top/",
-    "category": "build",
+    "category": "redstone",
     "description": {
       "cn": "浏览 Minecraft 建筑蓝图工具。",
       "tw": "瀏覽 Minecraft 建築藍圖工具。"
@@ -422,10 +422,10 @@
   {
     "name": "MCIMG",
     "url": "https://www.mcimg.com/",
-    "category": "build",
+    "category": "redstone",
     "description": {
-      "cn": "浏览 Minecraft 图像相关工具。",
-      "tw": "瀏覽 Minecraft 圖像相關工具。"
+      "cn": "建筑、生电投影下载。",
+      "tw": "建築、生電投影下載。"
     },
     "icon": "IM"
   },
@@ -462,10 +462,10 @@
   {
     "name": "OpenSTMC",
     "url": "https://openstmc.com/",
-    "category": "build",
+    "category": "redstone",
     "description": {
-      "cn": "浏览 Minecraft 建造相关工具。",
-      "tw": "瀏覽 Minecraft 建造相關工具。"
+      "cn": "投影版本转换、最大的储电研究平台。",
+      "tw": "投影版本轉換、最大的儲電研究平台。"
     },
     "icon": "OS"
   },
@@ -562,7 +562,7 @@
   {
     "name": "Technical Minecraft Docs",
     "url": "https://techmcdocs.github.io/",
-    "category": "wiki",
+    "category": "redstone",
     "description": {
       "cn": "查阅技术 Minecraft 机制文件。",
       "tw": "查閱技術 Minecraft 機制文件。"
@@ -594,8 +594,8 @@
     "url": "https://badel2.github.io/slime_seed_finder/slime.html",
     "category": "hardcore",
     "description": {
-      "cn": "使用史莱姆区块种子查找工具。",
-      "tw": "使用史萊姆區塊種子查找工具。"
+      "cn": "利用史莱姆区块反推伺服器种子码。",
+      "tw": "利用史萊姆區塊反推伺服器種子碼。"
     },
     "icon": "SL"
   },
@@ -604,8 +604,8 @@
     "url": "https://coordsfinder.com/",
     "category": "hardcore",
     "description": {
-      "cn": "使用座标查找与换算工具。",
-      "tw": "使用座標查找與換算工具。"
+      "cn": "使用深板岩纹理截图反推玩家座标。",
+      "tw": "使用深板岩紋理截圖反推玩家座標。"
     },
     "icon": "CO"
   },
@@ -614,8 +614,8 @@
     "url": "https://dupedb.net/home",
     "category": "hardcore",
     "description": {
-      "cn": "浏览生存技术相关资料。",
-      "tw": "瀏覽生存技術相關資料。"
+      "cn": "复制漏洞利用分享平台。",
+      "tw": "複製漏洞利用分享平台。"
     },
     "icon": "DB"
   },
