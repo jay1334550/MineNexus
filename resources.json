@@ -472,10 +472,10 @@
   {
     "name": "YuiMC",
     "url": "https://yuimc.com/",
-    "category": "commands",
+    "category": "server",
     "description": {
-      "cn": "浏览 Minecraft 线上工具。",
-      "tw": "瀏覽 Minecraft 線上工具。"
+      "cn": "浏览 Minecraft 公益伺服器。",
+      "tw": "瀏覽 Minecraft 公益伺服器。"
     },
     "icon": "YU"
   },
