@@ -1,5 +1,6 @@
 # MineNexus
 [![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
+
 我的世界網站導引站，協助玩家依分類尋找 Minecraft 工具、資源與社群網站。
 
 ## 網站功能
