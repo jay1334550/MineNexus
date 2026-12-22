@@ -658,5 +658,65 @@
       "tw": "查看 Minecraft 渲染效能最佳化模組。"
     },
     "icon": "SO"
+  },
+  {
+    "name": "AutoMods",
+    "url": "https://automods.cn/",
+    "category": "mods",
+    "description": {
+      "cn": "使用 AI 制作 Minecraft 模组。使用费用与点数规则以网站公告为准。",
+      "tw": "使用 AI 製作 Minecraft 模組。使用費用與點數規則以網站公告為準。"
+    },
+    "icon": "AM"
+  },
+  {
+    "name": "Minecraft 旗幟設計器",
+    "url": "https://minecraft-banner-designer.oss-cn-shenzhen.aliyuncs.com/mcbd.zip",
+    "category": "build",
+    "description": {
+      "cn": "设计 Minecraft 旗帜图案，链接为 ZIP 下载文件。",
+      "tw": "設計 Minecraft 旗幟圖案，連結為 ZIP 下載檔案。"
+    },
+    "icon": "BD"
+  },
+  {
+    "name": "Nether9",
+    "url": "https://spadix0.github.io/nether9/",
+    "category": "redstone",
+    "description": {
+      "cn": "根据世界种子查找下界基岩排列，供技术型农场选址参考。",
+      "tw": "依世界種子查找地獄基岩排列，供技術型農場選址參考。"
+    },
+    "icon": "N9"
+  },
+  {
+    "name": "Flower Map",
+    "url": "https://www.curseforge.com/minecraft/mc-mods/flowermap",
+    "category": "redstone",
+    "description": {
+      "cn": "查看花卉分布，辅助寻找不同花种和花卉农场选址。",
+      "tw": "查看花卉分布，輔助尋找不同花種與花卉農場選址。"
+    },
+    "icon": "FM"
+  },
+  {
+    "name": "LowYSwampHut",
+    "url": "https://github.com/M33Galaxy/LowYSwampHut",
+    "category": "redstone",
+    "description": {
+      "cn": "搜索低 Y 坐标女巫小屋，支持 Java 版 1.18 及以上版本。",
+      "tw": "搜尋低 Y 座標女巫小屋，支援 Java 版 1.18 及以上版本。"
+    },
+    "icon": "LY"
+  },
+  {
+    "name": "史萊姆農場投影生成器",
+    "url": "https://redenmc.com/slime-farm-generator.html",
+    "category": "redstone",
+    "description": {
+      "cn": "为技术型史莱姆农场生成建筑投影。",
+      "tw": "為生電史萊姆農場產生建築投影。"
+    },
+    "icon": "SF"
   }
 ]
